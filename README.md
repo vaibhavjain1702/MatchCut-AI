@@ -60,11 +60,13 @@ graph LR
 
 Three architectures were trained and compared on the SoccerNet Action Spotting benchmark (60-match subset):
 
-| Model | Test Accuracy | Test mAP | Val mAP (Best) | Epochs |
+| Model | Test mAP | Val mAP (Best) | Test Accuracy | Epochs |
 |---|---|---|---|---|
-| CNN Baseline (FC layers) | 89.1% | 12.7% | 10.2% | 20 |
-| **CNN + BiLSTM** | **96.3%** | **35.1%** | **38.4%** | 23 |
-| CNN + Transformer | 93.9% | 8.9% | 10.3% | 18 |
+| CNN Baseline (FC layers) | 12.7% | 10.2% | 89.1% | 20 |
+| **CNN + BiLSTM** | **35.1%** | **38.4%** | 96.3% | 23 |
+| CNN + Transformer | 8.9% | 10.3% | 93.9% | 18 |
+
+> **Read mAP, not accuracy.** Over 95% of frames are background, so a model that never finds a goal can still score high on accuracy.
 
 > **Key Finding:** The BiLSTM architecture significantly outperforms both the baseline and the Transformer on this dataset size, achieving **35.1% mAP** — approximately half of the state-of-the-art (~70% mAP) while using only **12% of the training data** and a single free-tier Google Colab GPU.
 
