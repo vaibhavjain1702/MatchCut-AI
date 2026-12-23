@@ -2,7 +2,9 @@
 
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://matchcut-ai.streamlit.app)
 
-**Live Demo:** [https://matchcut-ai.streamlit.app](https://matchcut-ai.streamlit.app)
+**See it on four unseen matches:** [matchcut-ai.vercel.app](https://matchcut-ai.vercel.app)
+
+**Try your own video:** [matchcut-ai.streamlit.app](https://matchcut-ai.streamlit.app) (may take a minute to wake up)
 
 **Why wait for the broadcast? AI-Powered Match Highlights in Seconds.**
 
