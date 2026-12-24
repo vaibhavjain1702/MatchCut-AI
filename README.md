@@ -1,6 +1,6 @@
 # ⚽ MatchCut AI
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://matchcut-ai.streamlit.app)
+[![Live demo](https://img.shields.io/badge/Live_demo-matchcut--ai.vercel.app-14532d)](https://matchcut-ai.vercel.app)
 
 **See it on four unseen matches:** [matchcut-ai.vercel.app](https://matchcut-ai.vercel.app)
 
